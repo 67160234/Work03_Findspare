@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+pymysql
+torch
+torchvision
+git+https://github.com/openai/CLIP.git
+numpy
+Pillow
+faiss-cpu==1.7.4
